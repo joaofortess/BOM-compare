@@ -1,0 +1,8 @@
+venv/
+# Ignoring data files
+*.xlsx
+*.csv
+*.html
+*.zip
+*.mp4
+*.pdf
